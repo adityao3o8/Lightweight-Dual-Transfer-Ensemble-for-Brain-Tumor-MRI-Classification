@@ -1,0 +1,14 @@
+# ML Models
+*.keras
+*.h5
+*.weights.h5
+
+# Environments (Strictly ignored)
+venv/
+venv311/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
