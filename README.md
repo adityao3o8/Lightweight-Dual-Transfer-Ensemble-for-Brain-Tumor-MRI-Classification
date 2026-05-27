@@ -2,16 +2,23 @@
 
 This repository contains a machine learning pipeline for classifying Brain MRI scans into four tumor categories (e.g., glioma, meningioma, no_tumor, pituitary). It includes various Convolutional Neural Network (CNN) implementations, Transfer Learning architectures, and an Ensemble method to maximize accuracy.
 
+
 ## Features
 
 - **Data Preprocessing & Augmentation**: Advanced robust data generation pipelines included in `augmentation.py` and `preprocess.py`.
+  
 - **Baseline CNN**: A custom neural network constructed in `cnn_model.py` and an enhanced version in `improved_model.py`.
-- **Transfer Learning**: State-of-the-art pretrained models are fine-tuned for high accuracy. 
+  
+- **Transfer Learning**: State-of-the-art pretrained models are fine-tuned for high accuracy.
   - `resnet50.py` - Uses the ResNet50 architecture.
   - `transfer_learning.py` - Uses the EfficientNetB0 architecture.
+    
 - **Ensemble Evaluation**: `ensemble.py` aggregates predictions from the ResNet50 and EfficientNet models using a weighted prediction strategy.
+  
 - **Segmentation Visualization**: `segmentation.py` generates tumor-region overlays (and supports loading a trained segmentation model if available).
-- **Exploration & Tooling**: `explore.py` and `test.py` offer dataset insights. 
+  
+- **Exploration & Tooling**: `explore.py` and `test.py` offer dataset insights.
+  
 
 ## Setup & Installation
 
@@ -26,6 +33,7 @@ venv\\Scripts\\activate  # Windows
 # Install dependencies
 pip install -r requirements.txt
 ```
+
 
 ## Dataset Structure
 
@@ -43,6 +51,7 @@ Training/
   ├── no_tumor/
   └── pituitary/
 ```
+
 
 ## Running the Application
 
